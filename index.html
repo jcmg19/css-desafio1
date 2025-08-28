@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0b1220">
+    <title>Desafío Maqueta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/images/hand.png" sizes="32x32" type="image/png">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="logo" href="#">Desafio 1</a>
+            <nav class="nav">
+                <a href="#features">Características</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <button class="btn btn-primary btn-cta">Comenzar</button>
+            <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="chat" id="principal">
+            <div class="container">
+                <div class="chat-app">
+                    <aside class="chat-sidebar">
+                        <div class="sidebar-header">
+                            <div class="user">
+                                <img src="assets/images/maria.jpg" alt="Maria" class="avatar sm">
+                                <div class="user-meta">
+                                    <strong>Maria</strong>
+                                    <small>Activo ahora</small>
+                                </div>
+                            </div>
+                            <div class="header-icons">
+                                <button class="icon-btn" aria-label="Mensajes">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M21 12a8 8 0 1 1-3.78-6.73L21 5l-1.27 3.78A7.96 7.96 0 0 1 21 12z" fill="none"></path>
+                                        <path d="M8 11h8M8 7h5"/>
+                                        <path d="M7 17l-3 3V7a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H7z"/>
+                                    </svg>
+                                </button>
+                                <button class="icon-btn" aria-label="Menú">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M4 6h16M4 12h16M4 18h16"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="sidebar-cta">
+                            <button class="btn btn-primary full">Nuevo Chat</button>
+                        </div>
+                        <ul class="chat-list">
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.27.14.jpg" alt="Juanta" class="avatar xs">
+                                <div>
+                                    <strong>Juanta</strong>
+                                    <small>A veros est accus…</small>
+                                </div>
+                            </li>
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.28.04.jpg" alt="Alberto" class="avatar xs">
+                                <div>
+                                    <strong>Alberto</strong>
+                                    <small>Blanditds praesentium…</small>
+                                </div>
+                            </li>
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.28.30.jpg" alt="Ignacio" class="avatar xs">
+                                <div>
+                                    <strong>Ignacio</strong>
+                                    <small>Offici debitis aut…</small>
+                                </div>
+                            </li>
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.30.34.jpg" alt="Claudia" class="avatar xs">
+                                <div>
+                                    <strong>Claudia</strong>
+                                    <small>Nam bene tempore…</small>
+                                </div>
+                            </li>
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.30.54.jpg" alt="María José" class="avatar xs">
+                                <div>
+                                    <strong>María José</strong>
+                                    <small>Impedit quos nemo…</small>
+                                </div>
+                            </li>
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.31.09.jpg" alt="Gonzalo" class="avatar xs">
+                                <div>
+                                    <strong>Gonzalo</strong>
+                                    <small>A veros est accus…</small>
+                                </div>
+                            </li>
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.32.16.jpg" alt="Juan Pablo" class="avatar xs">
+                                <div>
+                                    <strong>Juan Pablo</strong>
+                                    <small>Recusandibus saepe…</small>
+                                </div>
+                            </li>
+                            <li class="chat-item">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.32.44.jpg" alt="Magdalena" class="avatar xs">
+                                <div>
+                                    <strong>Magdalena</strong>
+                                    <small>Ut et voluptates…</small>
+                                </div>
+                            </li>
+                            <!-- Más items de ejemplo -->
+                        </ul>
+                    </aside>
+                    <section class="chat-main">
+                        <header class="conv-header" hidden>
+                            <div class="conv-peer">
+                                <img src="assets/images/Screen Shot 2018-11-28 at 15.27.14.jpg" alt="Contacto" class="avatar xs" id="peerAvatar">
+                                <div>
+                                    <strong id="peerName">Contacto</strong>
+                                    <small id="peerStatus">en línea</small>
+                                </div>
+                            </div>
+                            <button class="icon-btn" aria-label="Opciones">⋮</button>
+                        </header>
+
+                        <div class="messages" hidden id="messages">
+                            <div class="msg in">
+                                <p>¡Hola! ¿Listo para hacer networking?</p>
+                                <time>10:30</time>
+                            </div>
+                            <div class="msg out">
+                                <p>¡Sí! Cuéntame sobre tu proyecto.</p>
+                                <time>10:31</time>
+                            </div>
+                        </div>
+
+                        <form class="composer" hidden id="composer" onsubmit="return false;">
+                            <input id="composerInput" type="text" placeholder="Escribe un mensaje..." autocomplete="off">
+                            <button class="btn btn-primary" id="sendBtn">Enviar</button>
+                        </form>
+
+                        <div class="empty-state" id="empty">
+                            <div class="empty-icon">
+                                <img src="assets/images/hand.png" alt="Networking">
+                            </div>
+                            <h2 class="empty-title">Comienza el Networking</h2>
+                            <p class="empty-sub">Presiona el botón <strong>“Nuevo chat”</strong> para comenzar a crear nuevas redes de contacto para tu empresa o emprendimiento.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacto">
+        <div class="container footer-grid">
+            <div class="brand">
+                <a class="logo" href="#">Desafio 1</a>
+                <p>© 2025. Todos los derechos reservados.</p>
+            </div>
+            <form class="newsletter" action="#" method="post">
+                <label for="email">Suscríbete a nuestras novedades</label>
+                <div class="input-group">
+                    <input id="email" type="email" placeholder="tu@correo.com" required>
+                    <button class="btn btn-primary" type="submit">Enviar</button>
+                </div>
+            </form>
+        </div>
+    </footer>
+
+    <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+    });
+
+    // Interacciones del chat
+    const chatItems = document.querySelectorAll('.chat-item');
+    const empty = document.getElementById('empty');
+    const convHeader = document.querySelector('.conv-header');
+    const messages = document.getElementById('messages');
+    const composer = document.getElementById('composer');
+    const peerName = document.getElementById('peerName');
+    const peerAvatar = document.getElementById('peerAvatar');
+    const composerInput = document.getElementById('composerInput');
+    const sendBtn = document.getElementById('sendBtn');
+
+    chatItems.forEach(item => {
+        item.addEventListener('click', () => {
+            chatItems.forEach(i => i.classList.remove('active'));
+            item.classList.add('active');
+            const name = item.querySelector('strong')?.textContent || 'Contacto';
+            const img = item.querySelector('img')?.getAttribute('src');
+            peerName.textContent = name;
+            if (img) peerAvatar.setAttribute('src', img);
+            empty.hidden = true;
+            convHeader.hidden = false;
+            messages.hidden = false;
+            composer.hidden = false;
+            composerInput.focus();
+        });
+    });
+
+    sendBtn.addEventListener('click', () => {
+        const text = composerInput.value.trim();
+        if (!text) return;
+        const node = document.createElement('div');
+        node.className = 'msg out';
+        const p = document.createElement('p');
+        p.textContent = text;
+        const t = document.createElement('time');
+        const now = new Date();
+        t.textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        node.appendChild(p);
+        node.appendChild(t);
+        messages.appendChild(node);
+        messages.scrollTop = messages.scrollHeight;
+        composerInput.value = '';
+    });
+    </script>
+</body>
+</html>
+
